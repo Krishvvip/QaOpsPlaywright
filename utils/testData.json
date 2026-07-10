@@ -1,0 +1,18 @@
+[
+    {
+        "productName": "ZARA COAT 3",
+        "productName2": "ADIDAS ORIGINAL",
+        "email": "krishtest@gmail.com",
+        "password": "Test@123",
+        "CVV": "666",
+        "nameOnCard": "tester"
+    },
+    {
+        "productName": "ADIDAS ORIGINAL",
+        "email": "krishtest@gmail.com",
+        "password": "Test@123",
+        "CVV": "666",
+        "nameOnCard": "tester"
+    }
+]
+

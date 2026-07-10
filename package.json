@@ -1,0 +1,26 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "playE2E": "npx playwright test tests/E2EPageObject.spec.js",
+    "playWeb": "npx playwright test --grep @Web",
+    "cucumberTest": "npx cucumber-js --tags @order --parallel 2 --exit --format html:cucumber-report.html --retry 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@azure/identity": "^4.13.1",
+    "@azure/playwright": "^1.1.6",
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^25.9.1",
+    "allure-playwright": "^3.10.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
