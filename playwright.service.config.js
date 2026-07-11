@@ -22,6 +22,8 @@ export default defineConfig(
     --role "Storage Blob Data Contributor" 
     --scope "$(az storage account show --name pwstrgpwwe9d6 --resource-group pww --query id -o tsv)"
 
+    for github -> az role assignment create --assignee "$(az ad sp list --display-name 'github-playwright' --query '[0].appId' -o tsv)" --role "Storage Blob Data Contributor" --scope "$(az storage account show --name pwstrgpwwe9d6 --resource-group pww --query id -o tsv)"
+
     Note: The HTML reporter must be included before Playwright Workspaces Reporter.
     This configuration will replace any existing reporter settings from your base config.
     If you're already using other reporters, add them to this array.
