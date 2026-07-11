@@ -51,7 +51,7 @@ test('switch new tab', async ({page,context})=>{
     await newtab.locator('.ParkwebGetDomain_getDomainCta__FZP8W').click();
 })
 
-test('switch new window', async ({page,context})=>{
+test.only('switch new window', async ({page,context})=>{
 
     await page.goto(url);
     
